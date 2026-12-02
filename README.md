@@ -63,8 +63,9 @@ Segment rules (in order):
 
 Example retention row for the January 2025 cohort (20 customers): month 1 = 35%, month 2 = 55%, month 3 = 70%.
 
-<insert screenshot: docs/result_retention.png>
-<insert screenshot: docs/result_segments.png>
+![Data_Model](docs/Data_model.png)
+![Segment Summary](docs/Segment_summary.png)
+![Monthly Cohort Retention](docs/Monthly_cohort_retention.png)
 
 > **Important caveat:** the data is generated, and every customer places many orders, so the repeat-purchase rate comes out at 100% and the retention curve looks unrealistic. Real retail data is far lower and messier. The value of this project is the method. Re-run it on a real public dataset (for example the Online Retail dataset on Kaggle) before drawing any business conclusion.
 
@@ -72,12 +73,12 @@ Example retention row for the January 2025 cohort (20 customers): month 1 = 35%,
 
 ```
 sql/
-  00_requires_project1_setup.md   # note: needs the retail schema from Project 1
-  01_cohort_retention.sql
-  02_rfm_view.sql
-  03_segment_summary.sql
+  01_Setup_schema_and_data.sql
+  02_Analysis_queries.sql
 docs/
-  result_*.png
+  Data_model.png
+  Monthly_cohort_retention.png
+  Segment_summary.png
 ```
 
 ## 6. How to run it
@@ -101,8 +102,8 @@ docs/
 
 ## 9. What I learned
 
-<write 2-3 sentences in your own words, for example: how cohort analysis differs from a simple monthly active-users count>
+This project showed me how NTILE can turn recency, frequency and spend into simple 1-5 scores that group customers into segments like Champions or At risk. I also realised the scores are relative to this customer base, so the segments would change with a different dataset. The generated data gave a 100% repeat rate, which reminded me to check results for realism instead of trusting them.>
 
 ## 10. About
 
-Built by <your name> · <LinkedIn link>
+Built by Aditya Jain · [<LinkedIn link>](https://www.linkedin.com/in/aditya-jain-50512b173/)
