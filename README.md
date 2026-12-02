@@ -63,7 +63,7 @@ Segment rules (in order):
 
 Example retention row for the January 2025 cohort (20 customers): month 1 = 35%, month 2 = 55%, month 3 = 70%.
 
-![Data_Model](docs/Data_model.png)
+![Data_Model](docs/Data_model1.png)
 ![Segment Summary](docs/Segment_summary.png)
 ![Monthly Cohort Retention](docs/Monthly_cohort_retention.png)
 
