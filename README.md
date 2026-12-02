@@ -106,4 +106,4 @@ This project showed me how NTILE can turn recency, frequency and spend into simp
 
 ## 10. About
 
-Built by Aditya Jain · [<LinkedIn link>](https://www.linkedin.com/in/aditya-jain-50512b173/)
+Built by Aditya Jain · (https://www.linkedin.com/in/aditya-jain-50512b173/)
